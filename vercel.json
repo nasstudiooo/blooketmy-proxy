@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://blooketbot.schoolcheats.net/$1"
+    }
+  ]
+}
